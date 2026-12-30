@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Steel Stock Management: Complete Guide for TMT Distributors | SaudaOne</title>
+    <meta name="description" content="Learn how TMT steel distributors calculate brand-wise and division-wise stock, avoid manual reconciliation errors, and track purchase vs sale quantities clearly." />
+    <meta name="author" content="SaudaOne" />
+    <meta name="geo.region" content="IN" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#060B16" />
+    <link rel="canonical" href="https://saudaone.in/blog/steel-stock-management-guide/" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23F97316'/%3E%3Cpath d='M8 9h16M8 23h16M13 9v14M19 9v14M8 16h16' stroke='%23fff' stroke-width='2.5' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://saudaone.in/blog/steel-stock-management-guide/" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:title" content="Steel Stock Management: Complete Guide for TMT Distributors | SaudaOne" />
+    <meta property="og:description" content="Learn how TMT steel distributors calculate brand-wise and division-wise stock, avoid manual reconciliation errors, and track purchase vs sale quantities clearly." />
+    <meta property="og:image" content="https://saudaone.in/assets/images/blog-steel-stock-guide.webp" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="SaudaOne" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Steel Stock Management: Complete Guide for TMT Distributors | SaudaOne" />
+    <meta name="twitter:description" content="Learn how TMT steel distributors calculate brand-wise and division-wise stock, avoid manual reconciliation errors, and track purchase vs sale quantities clearly." />
+    <meta name="twitter:image" content="https://saudaone.in/assets/images/blog-steel-stock-guide.webp" />
+    <meta property="article:published_time" content="2026-12-29" />
+    <meta property="article:modified_time" content="2026-12-29" />
+    <meta property="article:section" content="Inventory Management" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+        --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+        --color-ink-950: #060B16;
+        --color-ink-900: #0B1324;
+        --color-ink-800: #121C33;
+        --color-ink-700: #1C2842;
+        --color-ink-600: #2A3956;
+        --color-brand-50: #EFF6FF;
+        --color-brand-100: #DBEAFE;
+        --color-brand-200: #BFDBFE;
+        --color-brand-300: #93C5FD;
+        --color-brand-400: #60A5FA;
+        --color-brand-500: #3B82F6;
+        --color-brand-600: #2563EB;
+        --color-brand-700: #1D4ED8;
+        --color-forge-50: #FFF7ED;
+        --color-forge-100: #FFEDD5;
+        --color-forge-400: #FB923C;
+        --color-forge-500: #F97316;
+        --color-forge-600: #EA580C;
+        --shadow-card: 0 1px 2px rgba(11,19,36,.05), 0 8px 24px -12px rgba(11,19,36,.12);
+        --shadow-lift: 0 24px 48px -16px rgba(11,19,36,.25);
+      }
+    </style>
+    <link rel="stylesheet" href="../../assets/css/saudaone.css" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://saudaone.in/#organization",
+      "name": "SaudaOne",
+      "url": "https://saudaone.in/",
+      "email": "info@saudaone.in",
+      "telephone": "+91-81030-85067",
+      "description": "Specialised Steel Trading ERP software built for TMT steel traders, distributors, dealers, and suppliers in India.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://saudaone.in/assets/images/og-saudaone.png"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://saudaone.in/blog/steel-stock-management-guide/#article",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://saudaone.in/blog/steel-stock-management-guide/"
+      },
+      "headline": "Steel Stock Management: A Complete Guide for TMT Distributors",
+      "description": "Learn how TMT steel distributors calculate brand-wise and division-wise stock, avoid manual reconciliation errors, and track purchase vs sale quantities clearly.",
+      "image": "https://saudaone.in/assets/images/blog-steel-stock-guide.webp",
+      "articleSection": "Inventory Management",
+      "inLanguage": "en-IN",
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-29",
+      "publisher": {
+        "@id": "https://saudaone.in/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://saudaone.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://saudaone.in/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Steel Stock Management: A Complete Guide for TMT Distributors",
+          "item": "https://saudaone.in/blog/steel-stock-management-guide/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is brand-wise steel stock calculated in a trading ERP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Brand-wise stock is calculated by comparing recorded Purchase quantities (in MT) against recorded Sale/Loading quantities (in MT) for each brand, optionally filtered by Division."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why should distributors track Fe500D and Fe550D separately?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Different TMT grades have distinct demand cycles, suppliers, and pricing. Grouping them together hides shortages in fast-moving grades and masks surplus stock in slower grades."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does transaction-based stock replace physical yard checks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Transaction-based stock gives continuous visibility from your recorded entries, while periodic physical checks verify actual weighment differences, handling losses, or yard counts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can stock discrepancies happen because of Excel naming typos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Minor differences like extra spaces or hyphens in brand names break spreadsheet lookup and SUMIF formulas. Centralised master records prevent this error."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body class="antialiased selection:bg-forge-100 selection:text-ink-900">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-white focus:text-ink-900 focus:px-4 focus:py-2 focus:rounded-lg">Skip to content</a>
+    <!-- ================= HEADER ================= -->
+    <header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 border-b border-transparent">
+      <div id="scroll-progress" class="absolute bottom-0 left-0 h-[2px] w-full bg-gradient-to-r from-forge-500 to-brand-400"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16 lg:h-[72px]">
+          <a href="../../index.html" class="flex items-center gap-2.5 group rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-forge-400" aria-label="SaudaOne Home">
+            <span class="flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-forge-500 to-forge-600 text-white shadow-lg shadow-forge-500/30 group-hover:scale-105 transition-transform">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 19h16"/><path d="M9 5v14"/><path d="M15 5v14"/><path d="M4 12h16"/></svg>
+            </span>
+            <span class="flex flex-col leading-none">
+              <span class="font-display font-extrabold text-xl text-white">Sauda<span class="text-forge-400">One</span></span>
+              <span class="text-[10px] font-medium tracking-[.18em] uppercase text-slate-400 mt-1 hidden sm:inline">Steel Trading ERP</span>
+            </span>
+          </a>
+
+          <nav class="hidden lg:flex items-center gap-1" aria-label="Primary Navigation">
+            <a href="../../index.html" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-white rounded-lg transition-colors">Home</a>
+
+            <div class="nav-dropdown relative" data-open="false">
+              <button type="button" aria-expanded="false" aria-haspopup="true" class="inline-flex items-center gap-1 px-3 py-2 text-sm font-medium text-slate-300 hover:text-white rounded-lg transition-colors cursor-pointer">
+                Product
+                <svg class="nav-chevron w-3.5 h-3.5 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+              <div class="nav-dropdown-panel absolute left-1/2 -translate-x-1/2 top-full pt-3 w-[640px] z-50">
+                <div class="rounded-2xl bg-white shadow-2xl border border-slate-200 p-4">
+                  <div class="grid grid-cols-2 gap-1.5">
+                    <a href="../../index.html" class="group/item flex items-start gap-3 p-2.5 rounded-xl border border-transparent hover:bg-slate-50 hover:border-slate-200 transition-colors"><span class="w-8 h-8 rounded-lg bg-slate-100 text-ink-900 group-hover/item:bg-ink-900 group-hover/item:text-forge-400 flex items-center justify-center shrink-0 transition-colors"><svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg></span><span class="min-w-0"><span class="block text-sm font-semibold text-ink-900 leading-tight">Overview</span><span class="block text-xs text-slate-500 mt-0.5 leading-snug">Complete Steel Trading ERP overview</span></span></a><a href="../../order-management/index.html" class="group/item flex items-start gap-3 p-2.5 rounded-xl border border-transparent hover:bg-slate-50 hover:border-slate-200 transition-colors"><span class="w-8 h-8 rounded-lg bg-slate-100 text-ink-900 group-hover/item:bg-ink-900 group-hover/item:text-forge-400 flex items-center justify-center shrink-0 transition-colors"><svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3"/></svg></span><span class="min-w-0"><span class="block text-sm font-semibold text-ink-900 leading-tight">Order Management</span><span class="block text-xs text-slate-500 mt-0.5 leading-snug">Track open, partial &amp; pending orders</span></span></a><a href="../../purchase-management/index.html" class="group/item flex items-start gap-3 p-2.5 rounded-xl border border-transparent hover:bg-slate-50 hover:border-slate-200 transition-colors"><span class="w-8 h-8 rounded-lg bg-slate-100 text-ink-900 group-hover/item:bg-ink-900 group-hover/item:text-forge-400 flex items-center justify-center shrink-0 transition-colors"><svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5"/></svg></span><span class="min-w-0"><span class="block text-sm font-semibold text-ink-900 leading-tight">Purchase Management</span><span class="block text-xs text-slate-500 mt-0.5 leading-snug">Plant &amp; vendor purchases by brand</span></span></a><a href="../../loading-management/index.html" class="group/item flex items-start gap-3 p-2.5 rounded-xl border border-transparent hover:bg-slate-50 hover:border-slate-200 transition-colors"><span class="w-8 h-8 rounded-lg bg-slate-100 text-ink-900 group-hover/item:bg-ink-900 group-hover/item:text-forge-400 flex items-center justify-center shrink-0 transition-colors"><svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg></span><span class="min-w-0"><span class="block text-sm font-semibold text-ink-900 leading-tight">Loading Management</span><span class="block text-xs text-slate-500 mt-0.5 leading-snug">Loading orders &amp; purchase allocation</span></span></a><a href="../../inventory-management/index.html" class="group/item flex items-start gap-3 p-2.5 rounded-xl border border-transparent hover:bg-slate-50 hover:border-slate-200 transition-colors"><span class="w-8 h-8 rounded-lg bg-slate-100 text-ink-900 group-hover/item:bg-ink-900 group-hover/item:text-forge-400 flex items-center justify-center shrink-0 transition-colors"><svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg></span><span class="min-w-0"><span class="block text-sm font-semibold text-ink-900 leading-tight">Inventory Management</span><span class="block text-xs text-slate-500 mt-0.5 leading-snug">Brand-wise &amp; division stock tracking</span></span></a><a href="../../payment-management/index.html" class="group/item flex items-start gap-3 p-2.5 rounded-xl border border-transparent hover:bg-slate-50 hover:border-slate-200 transition-colors"><span class="w-8 h-8 rounded-lg bg-slate-100 text-ink-900 group-hover/item:bg-ink-900 group-hover/item:text-forge-400 flex items-center justify-center shrink-0 transition-colors"><svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2z"/></svg></span><span class="min-w-0"><span class="block text-sm font-semibold text-ink-900 leading-tight">Payment Management</span><span class="block text-xs text-slate-500 mt-0.5 leading-snug">Partial payments, balances &amp; ageing</span></span></a><a href="../../customer-portal/index.html" class="group/item flex items-start gap-3 p-2.5 rounded-xl border border-transparent hover:bg-slate-50 hover:border-slate-200 transition-colors"><span class="w-8 h-8 rounded-lg bg-slate-100 text-ink-900 group-hover/item:bg-ink-900 group-hover/item:text-forge-400 flex items-center justify-center shrink-0 transition-colors"><svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9"/></svg></span><span class="min-w-0"><span class="block text-sm font-semibold text-ink-900 leading-tight">Customer Portal</span><span class="block text-xs text-slate-500 mt-0.5 leading-snug">UCode reports &amp; order requests</span></span></a><a href="../../business-reports/index.html" class="group/item flex items-start gap-3 p-2.5 rounded-xl border border-transparent hover:bg-slate-50 hover:border-slate-200 transition-colors"><span class="w-8 h-8 rounded-lg bg-slate-100 text-ink-900 group-hover/item:bg-ink-900 group-hover/item:text-forge-400 flex items-center justify-center shrink-0 transition-colors"><svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14"/></svg></span><span class="min-w-0"><span class="block text-sm font-semibold text-ink-900 leading-tight">Business Reports</span><span class="block text-xs text-slate-500 mt-0.5 leading-snug">Pending reports &amp; FY performance</span></span></a><a href="../../whatsapp-reminders/index.html" class="group/item flex items-start gap-3 p-2.5 rounded-xl border border-transparent hover:bg-slate-50 hover:border-slate-200 transition-colors"><span class="w-8 h-8 rounded-lg bg-slate-100 text-ink-900 group-hover/item:bg-ink-900 group-hover/item:text-forge-400 flex items-center justify-center shrink-0 transition-colors"><svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg></span><span class="min-w-0"><span class="block text-sm font-semibold text-ink-900 leading-tight">WhatsApp Reminders</span><span class="block text-xs text-slate-500 mt-0.5 leading-snug">Combined order &amp; payment reminders</span></span></a>
+                  </div>
+                  <div class="mt-3 pt-3 border-t border-slate-100 flex items-center justify-between px-2 text-xs">
+                    <span class="text-slate-500">One connected ERP built for Indian TMT steel businesses.</span>
+                    <a href="../../working.html" class="font-semibold text-brand-700 hover:text-forge-600 transition-colors">See full workflow &rarr;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="nav-dropdown relative" data-open="false">
+              <button type="button" aria-expanded="false" aria-haspopup="true" class="inline-flex items-center gap-1 px-3 py-2 text-sm font-medium text-white bg-white/10 rounded-lg transition-colors cursor-pointer">
+                Resources
+                <svg class="nav-chevron w-3.5 h-3.5 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+              <div class="nav-dropdown-panel absolute left-0 top-full pt-3 w-72 z-50">
+                <div class="rounded-2xl bg-white shadow-2xl border border-slate-200 p-2.5 space-y-1">
+                  <a href="../../blog/index.html" class="block px-3.5 py-2.5 rounded-xl border bg-forge-50 border-forge-200 transition-colors"><span class="block text-sm font-semibold text-ink-900">Blog</span><span class="block text-xs text-slate-500 mt-0.5">Steel Trading Knowledge Hub guides</span></a><a href="../../working.html" class="block px-3.5 py-2.5 rounded-xl border border-transparent hover:bg-slate-50 hover:border-slate-200 transition-colors"><span class="block text-sm font-semibold text-ink-900">Workflow Guide</span><span class="block text-xs text-slate-500 mt-0.5">Step-by-step interactive ERP flow</span></a><a href="../../roi.html" class="block px-3.5 py-2.5 rounded-xl border border-transparent hover:bg-slate-50 hover:border-slate-200 transition-colors"><span class="block text-sm font-semibold text-ink-900">ROI Calculator</span><span class="block text-xs text-slate-500 mt-0.5">Estimate ERP savings vs Excel</span></a><a href="../../subscription.html" class="block px-3.5 py-2.5 rounded-xl border border-transparent hover:bg-slate-50 hover:border-slate-200 transition-colors"><span class="block text-sm font-semibold text-ink-900">Pricing &amp; Plans</span><span class="block text-xs text-slate-500 mt-0.5">Starter, Standard &amp; Multi-Division</span></a><a href="../../index.html#faq" class="block px-3.5 py-2.5 rounded-xl border border-transparent hover:bg-slate-50 hover:border-slate-200 transition-colors"><span class="block text-sm font-semibold text-ink-900">FAQ</span><span class="block text-xs text-slate-500 mt-0.5">Common questions about SaudaOne</span></a>
+                </div>
+              </div>
+            </div>
+
+            <a href="../../subscription.html" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-white rounded-lg transition-colors">Pricing</a>
+            <a href="../../blog/index.html" class="px-3 py-2 text-sm font-medium text-white bg-white/10 rounded-lg transition-colors">Blog</a>
+            <a href="../../index.html#contact" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-white rounded-lg transition-colors">Contact</a>
+          </nav>
+
+          <div class="hidden lg:flex items-center gap-2">
+            <a href="#erp-login" data-erp-login class="px-4 py-2.5 text-sm font-semibold text-white/90 hover:text-white rounded-lg hover:bg-white/10 transition-colors">Login</a>
+            <a href="../../index.html#demo" class="inline-flex items-center gap-1.5 px-5 py-2.5 text-sm font-semibold text-white bg-forge-500 hover:bg-forge-600 rounded-xl shadow-lg shadow-forge-500/25 transition-all hover:-translate-y-px focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-ink-950 focus-visible:ring-forge-400">Request a Demo</a>
+          </div>
+
+          <div class="flex lg:hidden items-center gap-2">
+            <a href="../../index.html#demo" class="inline-flex items-center px-3.5 py-2 text-xs sm:text-sm font-semibold text-white bg-forge-500 hover:bg-forge-600 rounded-lg transition-colors">Demo</a>
+            <button id="mobile-menu-toggle" type="button" class="inline-flex items-center justify-center p-2.5 rounded-lg text-slate-200 hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-forge-400" aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle navigation menu">
+              <svg id="icon-menu-open" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+              <svg id="icon-menu-close" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden lg:hidden bg-ink-950/98 backdrop-blur-xl border-t border-white/10 max-h-[85vh] overflow-y-auto">
+        <nav class="px-4 pt-3 pb-6 space-y-1" aria-label="Mobile Navigation">
+          <a href="../../index.html" class="mobile-nav-link block px-4 py-3 text-base font-medium text-slate-200 hover:bg-white/5 rounded-lg">Home</a>
+
+          <div>
+            <button type="button" data-mobile-acc="mob-product" aria-expanded="false" class="w-full flex items-center justify-between px-4 py-3 text-base font-medium text-slate-200 hover:bg-white/5 rounded-lg">
+              <span>Product Modules</span>
+              <svg class="mobile-chev w-4 h-4 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="mob-product" class="mobile-acc-body">
+              <div class="pl-3 space-y-0.5 pb-2"><a href="../../index.html" class="mobile-nav-link block px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/5 rounded-lg">Overview</a><a href="../../order-management/index.html" class="mobile-nav-link block px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/5 rounded-lg">Order Management</a><a href="../../purchase-management/index.html" class="mobile-nav-link block px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/5 rounded-lg">Purchase Management</a><a href="../../loading-management/index.html" class="mobile-nav-link block px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/5 rounded-lg">Loading Management</a><a href="../../inventory-management/index.html" class="mobile-nav-link block px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/5 rounded-lg">Inventory Management</a><a href="../../payment-management/index.html" class="mobile-nav-link block px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/5 rounded-lg">Payment Management</a><a href="../../customer-portal/index.html" class="mobile-nav-link block px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/5 rounded-lg">Customer Portal</a><a href="../../business-reports/index.html" class="mobile-nav-link block px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/5 rounded-lg">Business Reports</a><a href="../../whatsapp-reminders/index.html" class="mobile-nav-link block px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/5 rounded-lg">WhatsApp Reminders</a></div>
+            </div>
+          </div>
+
+          <div>
+            <button type="button" data-mobile-acc="mob-resources" aria-expanded="false" class="w-full flex items-center justify-between px-4 py-3 text-base font-medium text-slate-200 hover:bg-white/5 rounded-lg">
+              <span>Resources</span>
+              <svg class="mobile-chev w-4 h-4 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="mob-resources" class="mobile-acc-body">
+              <div class="pl-3 space-y-0.5 pb-2"><a href="../../blog/index.html" class="mobile-nav-link block px-4 py-2 text-sm text-forge-400 font-semibold hover:text-white hover:bg-white/5 rounded-lg">Blog</a><a href="../../working.html" class="mobile-nav-link block px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/5 rounded-lg">Workflow Guide</a><a href="../../roi.html" class="mobile-nav-link block px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/5 rounded-lg">ROI Calculator</a><a href="../../subscription.html" class="mobile-nav-link block px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/5 rounded-lg">Pricing &amp; Plans</a><a href="../../index.html#faq" class="mobile-nav-link block px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-white/5 rounded-lg">FAQ</a></div>
+            </div>
+          </div>
+
+          <a href="../../subscription.html" class="mobile-nav-link block px-4 py-3 text-base font-medium text-slate-200 hover:bg-white/5 rounded-lg">Pricing &amp; Plans</a>
+          <a href="../../index.html#contact" class="mobile-nav-link block px-4 py-3 text-base font-medium text-slate-200 hover:bg-white/5 rounded-lg">Contact</a>
+
+          <div class="pt-3 mt-3 border-t border-white/10 flex flex-col gap-2.5">
+            <a href="#erp-login" data-erp-login class="mobile-nav-link w-full text-center px-4 py-3 text-base font-semibold text-white bg-white/10 hover:bg-white/15 rounded-lg">Login to SaudaOne</a>
+            <a href="../../index.html#demo" class="mobile-nav-link w-full text-center px-4 py-3 text-base font-semibold text-white bg-forge-500 hover:bg-forge-600 rounded-lg">Request a Demo</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+<main id="main">
+      <!-- ================= ARTICLE HEADER ================= -->
+      <section class="hero-bg relative overflow-hidden pt-28 sm:pt-32 lg:pt-36 pb-14 sm:pb-16">
+        <div class="grid-lines absolute inset-0" aria-hidden="true"></div>
+        <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="mb-6"><nav aria-label="Breadcrumb"><ol class="flex flex-wrap items-center gap-2 text-xs sm:text-sm text-slate-400"><li><a href="../../index.html" class="hover:text-white transition-colors">Home</a></li><li class="text-slate-600" aria-hidden="true">/</li><li><a href="../../blog/index.html" class="hover:text-white transition-colors">Blog</a></li><li class="text-slate-600" aria-hidden="true">/</li><li class="text-slate-200 font-medium" aria-current="page">Inventory Management</li></ol></nav></div>
+          <div class="flex flex-wrap items-center gap-3 text-xs font-semibold">
+            <span class="px-3 py-1 rounded-full bg-forge-500/20 text-forge-200 border border-forge-400/30">Inventory Management</span>
+            <span class="text-slate-300">8 min read</span>
+          </div>
+          <h1 class="mt-4 text-3xl sm:text-4xl lg:text-[2.75rem] font-extrabold text-white leading-[1.14]">Steel Stock Management: A Complete Guide for TMT Distributors</h1>
+          <p class="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed">Stock management in TMT steel distribution is fundamentally different from FMCG or electronics retail. You are rarely tracking barcode-scanned individual boxes sitting on a single shelf. Instead, steel distributors balance purchases across multiple plants, direct-to-site dispatches, godown stock, and multiple brands or grades simultaneously.</p>
+          <div class="mt-7 pt-6 border-t border-white/10 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-300">
+            <span class="inline-flex items-center gap-2"><span class="w-7 h-7 rounded-full bg-forge-500 text-white font-display font-bold text-xs flex items-center justify-center">S1</span>Published by <strong class="text-white">SaudaOne</strong></span>
+            <span>Last updated: <time datetime="2026-12-29" class="text-white font-medium">2026-12-29</time></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FEATURED IMAGE + ARTICLE BODY ================= -->
+      <article class="py-12 sm:py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <figure class="max-w-4xl mx-auto mb-12 rounded-3xl overflow-hidden shadow-lift border border-slate-200 bg-ink-950">
+            <img src="../../assets/images/blog-steel-stock-guide.webp" alt="Illustrative bar chart showing brand-wise TMT steel stock across divisions" width="1200" height="630" class="w-full h-auto block" />
+          </figure>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <!-- Sticky Desktop TOC -->
+            <aside class="lg:col-span-3 lg:sticky lg:top-24 order-1">
+              <div class="rounded-2xl bg-slate-50 border border-slate-200 p-5">
+                <p class="font-display text-xs font-bold uppercase tracking-wider text-ink-900 mb-3">On this page</p>
+                <nav id="article-toc" aria-label="Table of contents">
+                  <ul class="space-y-1"><li><a href="#why-different" class="block pl-3 py-1.5 border-l-2 border-transparent text-sm text-slate-600 hover:text-ink-900 hover:border-slate-300 transition-colors">Why Steel Stock Tracking Is Different from Retail Inventory</a></li><li><a href="#core-formula" class="block pl-3 py-1.5 border-l-2 border-transparent text-sm text-slate-600 hover:text-ink-900 hover:border-slate-300 transition-colors">Understanding Transaction-Based Stock Position</a></li><li><a href="#brand-and-division" class="block pl-3 py-1.5 border-l-2 border-transparent text-sm text-slate-600 hover:text-ink-900 hover:border-slate-300 transition-colors">Separating Stock by Brand and Division</a></li><li><a href="#worked-example" class="block pl-3 py-1.5 border-l-2 border-transparent text-sm text-slate-600 hover:text-ink-900 hover:border-slate-300 transition-colors">A Practical Multi-Brand Stock Example</a></li><li><a href="#reconciliation" class="block pl-3 py-1.5 border-l-2 border-transparent text-sm text-slate-600 hover:text-ink-900 hover:border-slate-300 transition-colors">Reconciliation Habits and Common Mistakes</a></li><li><a href="#erp-visibility" class="block pl-3 py-1.5 border-l-2 border-transparent text-sm text-slate-600 hover:text-ink-900 hover:border-slate-300 transition-colors">Maintaining Stock Clarity Without Duplicate Entry</a></li><li><a href="#checklist" class="block pl-3 py-1.5 border-l-2 border-transparent text-sm text-slate-600 hover:text-ink-900 hover:border-slate-300 transition-colors">Monthly Stock Review Checklist for TMT Distributors</a></li></ul>
+                </nav>
+              </div>
+              <div class="hidden lg:block mt-5 rounded-2xl bg-ink-900 text-white p-5">
+                <p class="font-display text-sm font-bold">See SaudaOne live</p>
+                <p class="mt-1.5 text-xs text-slate-300 leading-relaxed">Book a free demo tailored to your steel trading workflow.</p>
+                <a href="../../index.html#demo" class="mt-4 w-full inline-flex items-center justify-center px-4 py-2.5 text-xs font-semibold text-white bg-forge-500 hover:bg-forge-600 rounded-xl transition-colors">Book a Free Demo</a>
+              </div>
+            </aside>
+
+            <!-- Main Content -->
+            <div class="lg:col-span-9 max-w-3xl order-2">
+              <div class="article-prose">
+
+<h2 id="why-different">Why Steel Stock Tracking Is Different from Retail Inventory</h2>
+<p>In a standard warehouse business, goods always enter through one gate, sit in labeled bins, and leave through another gate. In steel trading and distribution, two things complicate simple bin-counting:</p>
+<ul>
+  <li><strong>Direct Plant-to-Site Movement:</strong> Many loads move straight from a rolling mill or vendor directly to a customer site against an open order and purchase—never physically touching your godown.</li>
+  <li><strong>Unit &amp; Brand Sensitivity:</strong> Customers specify exact brands and grades (for example, Brand X Fe500D vs Brand Y Fe550D). You cannot casually substitute one brand's surplus to cover another brand's shortage.</li>
+</ul>
+<p>Because of this, counting only physical bundles in your yard gives an incomplete picture. Owners need to see their <strong>transaction-based stock position</strong>—the net balance between total recorded purchases and total recorded sales/loading—alongside physical yard checks.</p>
+
+<h2 id="core-formula">Understanding Transaction-Based Stock Position</h2>
+<p>At its cleanest level, a distributor's net trading stock position for any brand is straightforward:</p>
+<div class="callout-info">
+  <p class="font-display text-lg font-extrabold text-ink-900 text-center">Stock Position (MT) = Total Purchase Qty (MT) &minus; Sale / Loading Qty (MT)</p>
+  <p class="mt-2 text-xs text-slate-600 text-center">Calculated separately per brand and filtered by division for accurate trading visibility.</p>
+</div>
+<p>A positive balance indicates you have purchased more tonnage than you have loaded or sold—meaning material is available in stock or waiting to be lifted from suppliers. A near-zero or negative difference warns you immediately that sales or loading commitments are outpacing booked purchases, creating rate-exposure risk if mill prices rise before you cover the gap.</p>
+
+<h2 id="brand-and-division">Separating Stock by Brand and Division</h2>
+<p>One of the most common mistakes in Excel stock registers is summing all TMT bars into one grand total. A grand total hides two dangerous operational situations at once:</p>
+<ul>
+  <li><strong>Hidden Shortages:</strong> If Brand X is +220 MT and Brand Y is &minus;140 MT, the combined sheet shows +80 MT—giving false confidence while Brand Y orders risk delay or margin loss.</li>
+  <li><strong>Division Distortion:</strong> Mixing TMT Fe500D, Fe550D, and Structural steel in the same table makes it impossible to spot slow-moving divisions tying up working capital.</li>
+</ul>
+<p>Separating every transaction by <strong>Brand</strong> and <strong>Division</strong> immediately clears the fog.</p>
+
+<h2 id="worked-example">A Practical Multi-Brand Stock Example</h2>
+<p>Consider a sample distributor tracking four brands across three divisions. Looking at the breakdown below clarifies decisions in seconds:</p>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Brand</th>
+        <th>Division</th>
+        <th>Purchase (MT)</th>
+        <th>Sale / Loading (MT)</th>
+        <th>Stock Difference (MT)</th>
+        <th>Operational Reading</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Brand X</strong></td>
+        <td>TMT Fe500D</td>
+        <td>800</td>
+        <td>620</td>
+        <td><strong>180</strong></td>
+        <td>Healthy buffer available for fresh orders.</td>
+      </tr>
+      <tr>
+        <td><strong>Brand Y</strong></td>
+        <td>TMT Fe550D</td>
+        <td>450</td>
+        <td>430</td>
+        <td><strong>20</strong></td>
+        <td>Low buffer — review upcoming demand before promising.</td>
+      </tr>
+      <tr>
+        <td><strong>Brand Z</strong></td>
+        <td>Structural</td>
+        <td>300</td>
+        <td>120</td>
+        <td><strong>180</strong></td>
+        <td>Slow-moving balance — pause extra buying.</td>
+      </tr>
+      <tr>
+        <td><strong>Brand W</strong></td>
+        <td>TMT Fe500D</td>
+        <td>600</td>
+        <td>410</td>
+        <td><strong>190</strong></td>
+        <td>Comfortable position across active Fe500D sales.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p><em>Note: The figures above are illustrative sample numbers to demonstrate the calculation logic.</em></p>
+<p>Notice how actionable that table becomes when you read it alongside <strong>Purchase Pending</strong> (how much of the purchase is still at the mill) and <strong>Order Pending</strong> (how much committed customer demand is waiting to load).</p>
+
+<h2 id="reconciliation">Reconciliation Habits and Common Mistakes</h2>
+<p>Even with good formulas, stock accuracy breaks down if everyday habits drift. Watch out for these frequent pitfalls:</p>
+<ol>
+  <li><strong>Updating Purchases Late:</strong> Delaying purchase entry for two or three days makes stock look artificially low or negative, causing duplicate supplier bookings.</li>
+  <li><strong>Inconsistent Brand Naming:</strong> Typing "Brand-X" in a purchase sheet and "Brand X" in a dispatch sheet causes spreadsheet <code>SUMIF</code> formulas to split the same brand into two separate lines.</li>
+  <li><strong>Maintaining a Separate Manual Stock Sheet:</strong> Copying data from purchase and order logs into a third stock Excel file guarantees drift the moment someone forgets to update one row.</li>
+  <li><strong>Forgetting Open Pending Orders:</strong> Transaction stock compares booked purchases against recorded sale/loading entries. Always pair it with your Order Pending report so you do not overlook unfulfilled customer promises.</li>
+</ol>
+
+<div class="callout-tip">
+  <p class="text-sm font-bold text-forge-600 uppercase tracking-wider">Best Practice</p>
+  <p class="mt-1 text-sm text-ink-900">Run a quick weekly comparison between your transaction stock difference and your physical godown + pending-at-plant check. Catching a 5 MT discrepancy in week one takes minutes; catching it at year-end takes days.</p>
+</div>
+
+<h2 id="erp-visibility">Maintaining Stock Clarity Without Duplicate Entry</h2>
+<p>The goal of modern steel stock tracking is not typing more numbers—it is deriving stock automatically from transactions your team is already recording. When every purchase and every loading/sale entry uses standardised Brand and Division master records, stock visibility stays fresh automatically.</p>
+
+<h2 id="checklist">Monthly Stock Review Checklist for TMT Distributors</h2>
+<p>Transaction-based stock visibility works best when paired with a disciplined monthly review. Use this practical checklist to catch hidden imbalances before they affect pricing or customer commitments:</p>
+<ul>
+  <li><strong>Check Negative or Near-Zero Brand Balances:</strong> A negative Purchase-minus-Sale figure indicates sales/loading entries have outpaced recorded purchases for that brand. Confirm immediately whether a plant purchase invoice is still unentered or whether you genuinely need to book covering supply.</li>
+  <li><strong>Verify Pending Plant Lifts Separately:</strong> Remember that purchased tonnage sitting unlifted at a mill counts inside total purchases. Cross-check your Brand Stock Ledger against your Purchase Pending report so you know what is physically in your yard versus waiting at a supplier's plant.</li>
+  <li><strong>Review Slow-Moving Divisions:</strong> Compare net balances across divisions (for instance, TMT Fe500D vs Fe550D vs Structural steel). A high balance in a slow-moving structural segment may tie up working capital better deployed into fast-turning TMT grades.</li>
+  <li><strong>Standardise Brand Master Names Quarterly:</strong> Audit your brand list periodically to ensure no duplicate spellings or inactive legacy labels linger inside reports.</li>
+  <li><strong>Audit Unlinked Loading Entries:</strong> Confirm that every completed dispatch has both a valid brand and linked purchase allocation so division-level totals reflect reality accurately.</li>
+</ul>
+<h3>Worked Scenario: Responding to a Sudden Site Demand Spike</h3>
+<p>Suppose a regular contractor calls requesting 75 MT of Brand Y Fe550D within five days. In a spreadsheet-only office, someone might check total yard stock, quote immediately, and later discover another party already had 60 MT reserved. When you read Brand Stock (+20 MT difference for Brand Y) alongside Order Pending and Purchase Pending, you immediately know the gap is 55 MT—allowing you to confirm plant availability and current rate <em>before</em> locking the selling price.</p>
+
+<div class="callout-product">
+  <p class="text-xs font-bold uppercase tracking-wider text-forge-400">How SaudaOne Supports Brand Stock Tracking</p>
+  <p class="mt-2 text-sm leading-relaxed">SaudaOne's <a href="../../inventory-management/index.html">Inventory &amp; Brand Stock Management</a> module tracks brand-wise stock differences directly from recorded <a href="../../purchase-management/index.html">Purchase</a> and Sale/<a href="../../loading-management/index.html">Loading</a> transactions, with clean Division filtering and a dashboard Brand Stock Ledger view. It pairs naturally with <a href="../../business-reports/index.html">Business Reports</a> for Order Pending and Purchase Pending context. Explore our guide on <a href="../../blog/multi-brand-steel-stock-management/index.html">multi-brand steel stock management</a> for deeper brand organisation tips.</p>
+</div>
+
+              </div>
+
+              <!-- Related Modules Box -->
+              <div class="mt-12 rounded-2xl bg-slate-50 border border-slate-200 p-6">
+                <p class="text-xs font-bold uppercase tracking-wider text-forge-600">Relevant SaudaOne Modules</p>
+                <p class="mt-1 text-sm text-slate-600">Explore how these workflows work inside SaudaOne Steel Trading ERP:</p>
+                <div class="mt-4 flex flex-wrap gap-2.5"><a href="../../inventory-management/index.html" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-semibold text-ink-900 hover:border-forge-400 hover:text-forge-600 transition-colors">Inventory Management &rarr;</a><a href="../../purchase-management/index.html" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-semibold text-ink-900 hover:border-forge-400 hover:text-forge-600 transition-colors">Purchase Management &rarr;</a><a href="../../loading-management/index.html" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-semibold text-ink-900 hover:border-forge-400 hover:text-forge-600 transition-colors">Loading Management &rarr;</a><a href="../../business-reports/index.html" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-semibold text-ink-900 hover:border-forge-400 hover:text-forge-600 transition-colors">Business Reports &rarr;</a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+            <!-- ================= FAQ ================= -->
+      <section id="faq" class="py-20 sm:py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center reveal">
+            <p class="text-xs font-bold uppercase tracking-[.18em] text-forge-600 mb-3">Frequently asked questions</p>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-ink-900 leading-tight">Frequently asked questions</h2>
+            <p class="mt-4 text-base text-slate-600">Quick answers related to this guide.</p>
+          </div>
+          <div class="faq-accordion mt-12 space-y-3 reveal">
+          <div class="rounded-2xl border border-forge-400/60 bg-forge-50/40 overflow-hidden transition-colors faq-item">
+            <h3>
+              <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-forge-500 cursor-pointer" aria-expanded="true" aria-controls="artfaq-answer-0" id="artfaq-q-0">
+                <span class="font-display text-[15px] sm:text-base font-bold text-ink-900">How is brand-wise steel stock calculated in a trading ERP?</span>
+                <span class="faq-icon w-8 h-8 rounded-full bg-forge-500 text-white rotate-45 flex items-center justify-center shrink-0 transition-all duration-300">
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14"/></svg>
+                </span>
+              </button>
+            </h3>
+            <div id="artfaq-answer-0" class="faq-body open" role="region" aria-labelledby="artfaq-q-0">
+              <div><p class="px-5 pb-5 sm:px-6 sm:pb-6 text-sm sm:text-base text-slate-600 leading-relaxed">Brand-wise stock is calculated by comparing recorded Purchase quantities (in MT) against recorded Sale/Loading quantities (in MT) for each brand, optionally filtered by Division.</p></div>
+            </div>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white overflow-hidden transition-colors faq-item">
+            <h3>
+              <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-forge-500 cursor-pointer" aria-expanded="false" aria-controls="artfaq-answer-1" id="artfaq-q-1">
+                <span class="font-display text-[15px] sm:text-base font-bold text-ink-900">Why should distributors track Fe500D and Fe550D separately?</span>
+                <span class="faq-icon w-8 h-8 rounded-full bg-slate-100 text-slate-600 flex items-center justify-center shrink-0 transition-all duration-300">
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14"/></svg>
+                </span>
+              </button>
+            </h3>
+            <div id="artfaq-answer-1" class="faq-body " role="region" aria-labelledby="artfaq-q-1">
+              <div><p class="px-5 pb-5 sm:px-6 sm:pb-6 text-sm sm:text-base text-slate-600 leading-relaxed">Different TMT grades have distinct demand cycles, suppliers, and pricing. Grouping them together hides shortages in fast-moving grades and masks surplus stock in slower grades.</p></div>
+            </div>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white overflow-hidden transition-colors faq-item">
+            <h3>
+              <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-forge-500 cursor-pointer" aria-expanded="false" aria-controls="artfaq-answer-2" id="artfaq-q-2">
+                <span class="font-display text-[15px] sm:text-base font-bold text-ink-900">Does transaction-based stock replace physical yard checks?</span>
+                <span class="faq-icon w-8 h-8 rounded-full bg-slate-100 text-slate-600 flex items-center justify-center shrink-0 transition-all duration-300">
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14"/></svg>
+                </span>
+              </button>
+            </h3>
+            <div id="artfaq-answer-2" class="faq-body " role="region" aria-labelledby="artfaq-q-2">
+              <div><p class="px-5 pb-5 sm:px-6 sm:pb-6 text-sm sm:text-base text-slate-600 leading-relaxed">No. Transaction-based stock gives continuous visibility from your recorded entries, while periodic physical checks verify actual weighment differences, handling losses, or yard counts.</p></div>
+            </div>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white overflow-hidden transition-colors faq-item">
+            <h3>
+              <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-forge-500 cursor-pointer" aria-expanded="false" aria-controls="artfaq-answer-3" id="artfaq-q-3">
+                <span class="font-display text-[15px] sm:text-base font-bold text-ink-900">Can stock discrepancies happen because of Excel naming typos?</span>
+                <span class="faq-icon w-8 h-8 rounded-full bg-slate-100 text-slate-600 flex items-center justify-center shrink-0 transition-all duration-300">
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14"/></svg>
+                </span>
+              </button>
+            </h3>
+            <div id="artfaq-answer-3" class="faq-body " role="region" aria-labelledby="artfaq-q-3">
+              <div><p class="px-5 pb-5 sm:px-6 sm:pb-6 text-sm sm:text-base text-slate-600 leading-relaxed">Yes. Minor differences like extra spaces or hyphens in brand names break spreadsheet lookup and SUMIF formulas. Centralised master records prevent this error.</p></div>
+            </div>
+          </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ================= RELATED ARTICLES ================= -->
+      <section class="py-16 sm:py-20 bg-slate-50 border-t border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex items-end justify-between gap-4 mb-8">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-[.18em] text-forge-600 mb-2">Keep learning</p>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-ink-900">Related articles</h2>
+            </div>
+            <a href="../../blog/index.html" class="text-sm font-semibold text-brand-700 hover:text-forge-600 transition-colors">All articles &rarr;</a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <a href="../../blog/multi-brand-steel-stock-management/index.html" class="group rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-card hover:shadow-lift hover:-translate-y-0.5 transition-all flex flex-col">
+          <div class="aspect-[1200/630] bg-ink-950 overflow-hidden">
+            <img src="../../assets/images/blog-multi-brand-stock.webp" alt="Horizontal bars showing separate stock levels across multiple TMT steel brands" width="1200" height="630" loading="lazy" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" />
+          </div>
+          <div class="p-5">
+            <span class="text-[11px] font-semibold text-forge-600">Inventory Management</span>
+            <h3 class="mt-1.5 font-display text-base font-bold text-ink-900 leading-snug group-hover:text-forge-600 transition-colors">How to Manage Multiple Steel Brands in One Steel Trading Business</h3>
+            <p class="mt-2 text-xs text-slate-500">8 min read</p>
+          </div>
+        </a><a href="../../blog/steel-purchase-management-guide/index.html" class="group rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-card hover:shadow-lift hover:-translate-y-0.5 transition-all flex flex-col">
+          <div class="aspect-[1200/630] bg-ink-950 overflow-hidden">
+            <img src="../../assets/images/blog-purchase-management-guide.webp" alt="Visual showing plant and vendor steel purchase allocation progress across brands" width="1200" height="630" loading="lazy" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" />
+          </div>
+          <div class="p-5">
+            <span class="text-[11px] font-semibold text-forge-600">Purchase Management</span>
+            <h3 class="mt-1.5 font-display text-base font-bold text-ink-900 leading-snug group-hover:text-forge-600 transition-colors">How to Manage Steel Purchases and Supplier Transactions</h3>
+            <p class="mt-2 text-xs text-slate-500">8 min read</p>
+          </div>
+        </a><a href="../../blog/how-to-manage-tmt-steel-trading-business/index.html" class="group rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-card hover:shadow-lift hover:-translate-y-0.5 transition-all flex flex-col">
+          <div class="aspect-[1200/630] bg-ink-950 overflow-hidden">
+            <img src="../../assets/images/blog-manage-tmt-business.webp" alt="Diagram showing a connected TMT steel trading workflow from order to payment collection" width="1200" height="630" loading="lazy" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" />
+          </div>
+          <div class="p-5">
+            <span class="text-[11px] font-semibold text-forge-600">Steel Business Management</span>
+            <h3 class="mt-1.5 font-display text-base font-bold text-ink-900 leading-snug group-hover:text-forge-600 transition-colors">How to Manage a TMT Steel Trading Business Efficiently</h3>
+            <p class="mt-2 text-xs text-slate-500">9 min read</p>
+          </div>
+        </a>
+          </div>
+        </div>
+      </section>
+            <!-- ================= FINAL CTA ================= -->
+      <section class="py-16 sm:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="reveal hero-bg rounded-[2rem] px-6 py-14 sm:px-14 sm:py-20 text-center shadow-lift relative overflow-hidden">
+            <div class="absolute inset-0 grid-lines" aria-hidden="true"></div>
+            <div class="relative max-w-3xl mx-auto">
+              <p class="text-xs font-bold uppercase tracking-[.18em] text-forge-400 mb-4">From Excel to Excellence</p>
+              <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight">Put this guide into practice with SaudaOne.</h2>
+              <p class="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed">Book a free walkthrough to see how Orders, Purchases, Loading, Brand Stock, Payments, and Reports connect in one platform.</p>
+              <div class="mt-9 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3.5">
+                <a href="../../index.html#demo" class="inline-flex items-center justify-center gap-2 px-7 py-4 text-base font-semibold text-white bg-forge-500 hover:bg-forge-600 rounded-xl shadow-xl shadow-forge-500/30 transition-all hover:-translate-y-0.5">Book a Free Demo</a>
+                <a href="../../subscription.html" class="inline-flex items-center justify-center gap-2 px-7 py-4 text-base font-semibold text-white bg-white/10 hover:bg-white/15 border border-white/20 rounded-xl transition-colors">View Pricing &amp; Plans</a>
+                <a href="../../roi.html" class="inline-flex items-center justify-center gap-2 px-6 py-4 text-base font-semibold text-forge-100 bg-forge-500/10 hover:bg-forge-500/20 border border-forge-400/30 rounded-xl transition-colors">Calculate Your Savings</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+</main>
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-ink-950 text-slate-300 relative overflow-hidden">
+      <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-forge-500/60 to-transparent" aria-hidden="true"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+          <div class="lg:col-span-4">
+            <a href="../../index.html" class="inline-flex items-center gap-2.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-forge-400">
+              <span class="flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-forge-500 to-forge-600 text-white">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 19h16"/><path d="M9 5v14"/><path d="M15 5v14"/><path d="M4 12h16"/></svg>
+              </span>
+              <span class="font-display font-extrabold text-xl text-white">Sauda<span class="text-forge-400">One</span></span>
+            </a>
+            <p class="mt-4 text-sm font-semibold text-white">From Excel to Excellence.</p>
+            <p class="mt-2 text-sm text-slate-400 leading-relaxed max-w-sm">A specialised business management ERP for TMT steel traders, distributors, dealers, and suppliers. Orders, Purchases, Loading, Payments, Stock, and Reports in one connected platform.</p>
+            <div class="mt-5 flex flex-wrap items-center gap-3">
+              <a href="#erp-login" data-erp-login class="inline-flex items-center px-4 py-2 text-xs font-semibold text-white bg-white/10 hover:bg-white/15 border border-white/10 rounded-lg transition-colors">Login</a>
+              <a href="../../index.html#demo" class="inline-flex items-center px-4 py-2 text-xs font-semibold text-white bg-forge-500 hover:bg-forge-600 rounded-lg transition-colors">Request a Demo</a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-3">
+            <h3 class="font-display text-xs font-bold uppercase tracking-wider text-white mb-4">ERP Modules</h3>
+            <ul class="space-y-2.5 text-sm">
+              <li><a href="../../order-management/index.html" class="text-slate-400 hover:text-white transition-colors">Order Management</a></li>
+              <li><a href="../../purchase-management/index.html" class="text-slate-400 hover:text-white transition-colors">Purchase Management</a></li>
+              <li><a href="../../loading-management/index.html" class="text-slate-400 hover:text-white transition-colors">Loading Management</a></li>
+              <li><a href="../../inventory-management/index.html" class="text-slate-400 hover:text-white transition-colors">Inventory Management</a></li>
+              <li><a href="../../payment-management/index.html" class="text-slate-400 hover:text-white transition-colors">Payment Management</a></li>
+              <li><a href="../../customer-portal/index.html" class="text-slate-400 hover:text-white transition-colors">Customer Portal</a></li>
+              <li><a href="../../business-reports/index.html" class="text-slate-400 hover:text-white transition-colors">Business Reports</a></li>
+              <li><a href="../../whatsapp-reminders/index.html" class="text-slate-400 hover:text-white transition-colors">WhatsApp Reminders</a></li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-2">
+            <h3 class="font-display text-xs font-bold uppercase tracking-wider text-white mb-4">Resources</h3>
+            <ul class="space-y-2.5 text-sm">
+              <li><a href="../../index.html" class="text-slate-400 hover:text-white transition-colors">ERP Overview</a></li>
+              <li><a href="../../blog/index.html" class="text-slate-400 hover:text-white transition-colors">Knowledge Hub Blog</a></li>
+              <li><a href="../../working.html" class="text-slate-400 hover:text-white transition-colors">Workflow Guide</a></li>
+              <li><a href="../../roi.html" class="text-slate-400 hover:text-white transition-colors">ROI Calculator</a></li>
+              <li><a href="../../subscription.html" class="text-slate-400 hover:text-white transition-colors">Pricing &amp; Plans</a></li>
+              <li><a href="../../index.html#faq" class="text-slate-400 hover:text-white transition-colors">FAQ</a></li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-3">
+            <h3 class="font-display text-xs font-bold uppercase tracking-wider text-white mb-4">Contact</h3>
+            <ul class="space-y-3 text-sm text-slate-400">
+              <li><span class="block text-xs text-slate-500">Email</span><a href="mailto:info@saudaone.in" class="text-slate-300 hover:text-white transition-colors">info@saudaone.in</a></li>
+              <li><span class="block text-xs text-slate-500">Phone / WhatsApp</span><a href="tel:+918103085067" class="text-slate-300 hover:text-white transition-colors">+91 81030 85067</a></li>
+              <li class="pt-1"><a href="../../index.html#contact" class="text-forge-400 hover:text-white font-medium transition-colors">Contact Our Team &rarr;</a></li>
+            </ul>
+            <div class="mt-6 pt-5 border-t border-white/10 flex flex-wrap gap-x-5 gap-y-2 text-xs">
+              <button type="button" data-open-modal="privacy" class="text-slate-400 hover:text-white transition-colors cursor-pointer">Privacy Policy</button>
+              <button type="button" data-open-modal="terms" class="text-slate-400 hover:text-white transition-colors cursor-pointer">Terms and Conditions</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+          <p>&copy; <span id="copyright-year">2026</span> SaudaOne. All rights reserved.</p>
+          <p>Built for TMT Steel Traders, Distributors, Dealers &amp; Suppliers.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button id="back-to-top" type="button" aria-label="Back to top" class="fixed bottom-5 right-5 z-40 w-11 h-11 rounded-full bg-ink-900 text-white shadow-lift border border-white/10 flex items-center justify-center opacity-0 pointer-events-none translate-y-3 transition-all duration-300 hover:bg-forge-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-forge-400 cursor-pointer">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
+    </button>
+
+    <!-- Modal -->
+    <div id="site-modal" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-ink-950/70 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="bg-white rounded-2xl shadow-2xl max-w-lg w-full max-h-[85vh] flex flex-col overflow-hidden">
+        <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200">
+          <h3 id="modal-title" class="font-display text-lg font-bold text-ink-900">Modal Title</h3>
+          <button type="button" id="modal-close-btn" class="p-2 rounded-lg text-slate-500 hover:text-ink-900 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 cursor-pointer" aria-label="Close modal">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <div id="modal-body" class="p-6 text-sm text-slate-600 leading-relaxed overflow-y-auto space-y-3"></div>
+        <div class="px-6 py-4 bg-slate-50 border-t border-slate-200 flex justify-end">
+          <button type="button" id="modal-ok-btn" class="px-5 py-2 text-sm font-semibold text-white bg-ink-900 hover:bg-ink-700 rounded-lg transition-colors cursor-pointer">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="../../assets/js/site.js" defer></script>
+  </body>
+</html>
